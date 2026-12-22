@@ -13,7 +13,7 @@ Full list: [CHANGELOG](../CHANGELOG.md).
 ## Option A: Add v11 as a new bot
 _Available once the template page shows template v11. Until then, use Option B._
 
-Open [Inbox Sentry](https://x.ai/bot/H0gR9Cfsk3eXurkkcjaV2) and add it.
+Open [Inbox Sentry](https://x.ai/bot/cSg8wgocp6ySwAWfMZTkM) and add it.
 - You get the new routines, skills and rules exactly as shipped.
 - The new bot starts fresh. Your old bot's memory, ratings history and feedback (right, wrong, missed one) don't carry over. You'll reconnect your Outlook accounts, choose scan times, and turn back on any extras (color tags, Sentry Review folder, email summaries).
 - Pause or remove the old bot's routines so two bots don't scan every morning.

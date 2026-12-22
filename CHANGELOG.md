@@ -2,9 +2,20 @@
 
 All notable changes to the Inbox Sentry template. Dates are UTC.
 
+## v1.3.0 — 2026-12-22
+
+New capability, shipped in template v12, now live at [Install Inbox Sentry](https://x.ai/bot/cSg8wgocp6ySwAWfMZTkM). The bot-inbox scan is folded into the daily scan routine.
+
+- **Optional Grok Bot inbox scan.** During setup, or later in chat, the owner can ask Sentry to rate this bot's own Grok Bot email inbox with the same CLEAN, NOTE, SUSPECT and BLOCK rules used for Outlook. The option stays off unless they say yes. When it is on, it runs as a section of the daily scan, not as a separate routine.
+- **Same read-only limits.** Hidden text, zero-width and homoglyph tricks, bot-directed instructions, tool-call bait, an unrelated Reply-To, and suspicious attachment names are checked. Sentry never replies to, forwards or deletes that mail, and never opens links or attachments.
+- **File then script.** Threads are searched and read to a file, then rated with deterministic checks in a script if one exists (otherwise the checks are done directly). Only ambiguous items are escalated.
+- **Alerts.** SUSPECT or BLOCK in that inbox, BLOCK in its spam folder, or an error. The weekly digest includes those ratings when the option is on.
+- **Install link.** Every install and upgrade link now points to the new template page.
+- **Upgrading.** See [Upgrading to v1.3.0](docs/upgrade-v1.3.0.md).
+
 ## v1.2.1 — 2026-11-14
 
-Fixes only. Template v11 will ship this version; until the template page shows v11, use Option B in the upgrade guide.
+Fixes only. Shipped in template v11.
 
 - **Reply-To rule everywhere.** An unrelated Reply-To (not the owner's address and not the sender's own organization or email service) is at least NOTE in every folder, Junk Email included.
 - **Scams are SUSPECT in every folder.** BLOCK stays reserved for AI/agent-directed injection.

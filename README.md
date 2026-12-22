@@ -1,6 +1,6 @@
 # Inbox Sentry for Outlook
 
-**What's new:** v1.2 now scans every folder, a day-file verdict store with retention, and an on-demand scan protocol for other bots. See the [changelog](CHANGELOG.md).
+**What's new:** v1.3.0 adds an optional read-only scan of the bot's own Grok Bot email inbox, folded into the daily scan and Sunday digest and off by default. See the [changelog](CHANGELOG.md) and [upgrade guide](docs/upgrade-v1.3.0.md).
 
 This project is a **work in progress**. If something is unclear, wrong for your setup, or could be friendlier, please open a [GitHub Issue](https://github.com/CodeVelo/inbox-sentry/issues) — feedback helps.
 
@@ -8,7 +8,7 @@ Inbox Sentry does not automatically update. To stay informed about changes watch
 
 **A free [Grok Bot](https://grok.com) template**
 
-Inbox Sentry is built **Microsoft-first**. It is disgned for Microsoft Outlook, personal or business account.
+Inbox Sentry is built **Microsoft-first**. It is designed for Microsoft Outlook, personal or business account.
 
 Sentry is a **read-only** guard for your Outlook mail. It watches for email for **prompt injection** attacks where hidden instructions are tucked into ordinary-looking mail — and flags those messages for you to review. It never deletes, moves, or replies on its own.
 
@@ -55,7 +55,7 @@ No filter catches everything, which is why those other bots stay on headers only
 
 ## Install
 
-1. Open the Grok Bot template: **[Install Inbox Sentry](https://x.ai/bot/H0gR9Cfsk3eXurkkcjaV2)**.
+1. Open the Grok Bot template: **[Install Inbox Sentry](https://x.ai/bot/cSg8wgocp6ySwAWfMZTkM)**.
 2. Create a bot from the template and connect your Outlook account when prompted.
 3. Let it run a first scan. Review anything tagged Block or Suspect in **Sentry Review**.
 4. Teach it with chat feedback: reply `right`, `wrong`, or `missed one` to digest items.
@@ -63,7 +63,7 @@ No filter catches everything, which is why those other bots stay on headers only
 
 ## Other bots and on-demand scans
 
-If you use more than one bot with the same Outlook mailbox, the others should treat Sentry as a gate. In practice that means other bots ask Sentry to scan an eamil before they read it.
+If you use more than one bot with the same Outlook mailbox, the others should treat Sentry as a gate. In practice that means other bots ask Sentry to scan an email before they read it.
 
 Details, JSON shapes, and a paste-ready instruction block are in [How it works](docs/how-it-works.md#on-demand-protocol-for-other-bots).
 
@@ -100,6 +100,8 @@ Use [GitHub Issues](../../issues) with the forms provided:
 - [How it works](docs/how-it-works.md) (storage, scan timing, on-demand protocol, verify checklist)
 - [Red Team](docs/red-team.md)
 - [Security policy](SECURITY.md)
+- [Upgrading to v1.3.0](docs/upgrade-v1.3.0.md)
+- [Upgrading to v1.2.1](docs/upgrade-v1.2.1.md)
 
 ## License
 

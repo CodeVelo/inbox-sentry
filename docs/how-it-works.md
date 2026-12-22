@@ -21,7 +21,7 @@ Full notes: [Releases / changelog](https://github.com/CodeVelo/inbox-sentry/rele
 ### How to upgrade from an earlier version
 Bots you've added currently don't update on their own. Pick whichever of these suits you:
 
-**Option 1: Add v1.2 as a new bot.** Open [Inbox Sentry](https://x.ai/bot/H0gR9Cfsk3eXurkkcjaV2) and add it. You get the new setup, scan routines and rules. The new bot starts fresh, so with a new bot you currently need to reconnect your Outlook accounts, choose your scan times, and turn back on any extras you'd enabled (color tags, the Sentry Review folder, or email summaries). Your old bot keeps its history until you remove it. Pause its routines so the two don't both scan every morning.
+**Option 1: Add v1.2 as a new bot.** Open [Inbox Sentry](https://x.ai/bot/cSg8wgocp6ySwAWfMZTkM) and add it. You get the new setup, scan routines and rules. The new bot starts fresh, so with a new bot you currently need to reconnect your Outlook accounts, choose your scan times, and turn back on any extras you'd enabled (color tags, the Sentry Review folder, or email summaries). Your old bot keeps its history until you remove it. Pause its routines so the two don't both scan every morning.
 
 **Option 2: Ask your current bot to update itself.** Send it a message like: "Please adopt the Inbox Sentry v1.2 changes listed in https://github.com/CodeVelo/inbox-sentry/releases, and show me each change before you make it." Your connected accounts, scan history and settings stay in place, since nothing is reinstalled. Review each change it proposes, especially the updated daily scan routine.
 
